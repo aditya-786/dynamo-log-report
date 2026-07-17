@@ -1,0 +1,8 @@
+solution/
+tests/
+.git/
+.dynamo/
+.github/
+.harbor/
+__pycache__/
+*.pyc
